@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grocery Shop</title>
+
+<!--Link-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Solway:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/categories.css">
+   <link rel="stylesheet" href="./assets/css/checkout.css">
+</head>
+<body>
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-basket"></i>
+        <span>GroCo</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <a href="#"><i class="bi bi-search"></i></a>
+          <a href="cart.html" class="cart-link">
+            <i class="bi bi-cart3"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+          <a href="#"><i class="bi bi-person-fill"></i></a>
+        </div>
+      </div>
+    </div>
+</nav>
+<!--checkout-->
+
+
+<<section class="checkout-section">
+  <div class="container">
+    <h2 class="checkout-title">Check Out</h2>
+
+    <div class="checkout-wrapper">
+      
+      <!-- Left Side -->
+      <div class="checkout-left">
+        <div class="steps">
+          <span class="active">1 Shipping</span>
+          <span>2 Payment</span>
+          <span>3 Confirm</span>
+        </div>
+
+        <h4>Delivery Information</h4>
+
+        <div class="form-row">
+          <input type="text" placeholder="First Name">
+          <input type="text" placeholder="Last Name">
+        </div>
+
+        <input type="email" placeholder="Email Address">
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="Street Address">
+
+        <div class="form-row three-col">
+          <input type="text" placeholder="City">
+          <input type="text" placeholder="State / Province">
+          <input type="text" placeholder="ZIP / Postal Code">
+        </div>
+
+        <input type="text" placeholder="Country">
+
+        <h4>Payment Options</h4>
+        <div class="payment-options">
+          <label><input type="radio" name="payment" value="Card"> Card</label>
+          <label><input type="radio" name="payment" value="UPI"> UPI</label>
+          <label><input type="radio" name="payment" value="Netbanking"> Netbanking</label>
+        </div>
+
+        <h4>Promo Code</h4>
+        <div class="promo-row">
+          <input type="text" id="promoInput" placeholder="333 222 44 555">
+          <button type="button" class="apply-btn" onclick="applyPromo()">Applied</button>
+        </div>
+
+        <div class="continue-wrap">
+          <button type="button" class="continue-btn" onclick="goToPayment()">Continue to Payment</button>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="checkout-right">
+        <h4>Order Summary</h4>
+
+        <div class="summary-item">
+          <img id="summaryImg" src="" alt="product">
+          <div class="summary-text">
+            <p id="summaryName">Fresh Milk</p>
+            <small>Quantity 1</small>
+          </div>
+          <span id="summaryPrice">$8.99</span>
+        </div>
+
+        <div class="summary-totals">
+          <p><span>Subtotal</span><span id="subtotal">$8.99</span></p>
+          <p><span>Shipping</span><span>$35.00</span></p>
+          <p class="total"><span>Total</span><span id="total">$43.99</span></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--Footer-->
+<footer class="footer-section" id="footer">
+  <div class="container footer-container">
+    <div class="container">
+      <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <div class="footer-box">
+          <a href="#home" class="footer-logo">
+            <i class="bi bi-basket"></i>
+            <span>GroCo</span>
+          </a>
+
+          <p class="footer-desc">
+            Lorem ipsum Dolor,sit Amet Consectetur Adipisicing Elite
+            Earum Aials Volupats Labore Est.Dolorum Tenetur!
+          </p>
+
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+        <div class="footer-box">
+          <h4>contact Info</h4>
+
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone-fill"></i> +123-9887-0987</li>
+            <li><i class="bi bi-telephone-fill"></i> +123-9887-0987</li>
+            <li><i class="bi bi-envelope-fill"></i> gyauthi@gmail.com</li>
+            <li><i class="bi bi-geo-alt-fill"></i> Mumbai ,India-9989876</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+        <div class="footer-box">
+          <h4>Quick Link</h4>
+
+          <ul class="footer-links">
+            <li>Home</li>
+            <li>Features</li>
+            <li>Products</li>
+            <li>Categories</li>
+            <li>Review</li>
+            <li>Blog</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 col-xl-4">
+        <div class="footer-box">
+          <h4>Newsletter</h4>
+
+          <p class="newsletter-text">Subscribe For Latest Updates</p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter Your Email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  </div>
+</footer>
+  <script>
+    const product = JSON.parse(localStorage.getItem("checkoutProduct"));
+
+if (product) {
+  const price = parseFloat(String(product.price).replace("$", ""));
+  const shipping = 35;
+  const total = price + shipping;
+
+  document.getElementById("summaryImg").src = product.img;
+  document.getElementById("summaryName").textContent = product.name;
+  document.getElementById("summaryPrice").textContent = "$" + price.toFixed(2);
+  document.getElementById("subtotal").textContent = "$" + price.toFixed(2);
+  document.getElementById("total").textContent = "$" + total.toFixed(2);
+}
+
+function applyPromo() {
+  const promo = document.getElementById("promoInput").value.trim();
+
+  if (promo !== "") {
+    localStorage.setItem("promoCode", promo);
+    alert("Promo code applied successfully");
+  } else {
+    alert("Please enter promo code");
+  }
+}
+
+function goToPayment() {
+  const selectedPayment = document.querySelector('input[name="payment"]:checked');
+
+  if (!selectedPayment) {
+    alert("Please select payment option");
+    return;
+  }
+
+  localStorage.setItem("paymentMethod", selectedPayment.value);
+  window.location.href = "payment.html";
+}
+  </script>
+</script>
+  <script src="./assets/js/script.js"></script>
+  </script>
+  <script src="./assets/js/cate.js"></script>
+</body>
+</html>
